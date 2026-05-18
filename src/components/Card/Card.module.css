@@ -5,9 +5,7 @@
   padding: 14px 16px;
   cursor: grab;
   user-select: none;
-  transition:
-    opacity 0.15s,
-    border-color 0.15s;
+  transition: opacity 0.15s, border-color 0.15s;
   position: relative;
 }
 
@@ -44,7 +42,6 @@
   color: #111;
   font-family: inherit;
   padding: 0;
-  margin-bottom: 0;
   caret-color: #111;
 }
 
@@ -76,4 +73,20 @@
 
 .desc::placeholder {
   color: #ccc;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 12px 14px;
+    /* larger touch target */
+    min-height: 56px;
+  }
+
+  .name {
+    font-size: 14px;
+  }
+
+  .desc {
+    font-size: 13px;
+  }
 }

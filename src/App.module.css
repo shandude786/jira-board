@@ -6,3 +6,9 @@
   padding: 2.5rem 1rem;
   background: #f5f4f0;
 }
+
+@media (max-width: 768px) {
+  .main {
+    padding: 1.25rem 0.75rem;
+  }
+}

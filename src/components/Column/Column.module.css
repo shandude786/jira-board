@@ -3,9 +3,7 @@
   border-radius: 12px;
   border: 0.5px solid rgba(0, 0, 0, 0.1);
   overflow: hidden;
-  transition:
-    background 0.15s,
-    border-color 0.15s;
+  transition: background 0.15s, border-color 0.15s;
 }
 
 .col.over {
@@ -54,4 +52,15 @@
   border-radius: 2px;
   background: rgba(83, 74, 183, 0.5);
   margin: 2px 0;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 12px 16px 10px;
+  }
+
+  .body {
+    padding: 10px;
+    min-height: 80px;
+  }
 }

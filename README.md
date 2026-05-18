@@ -1,6 +1,6 @@
 # Jira Board — Kanban MVP
 
-A minimal Kanban board built with React 18 + Vite. Supports drag-and-drop across three columns with inline-editable cards. No external drag libraries — pure HTML5 Drag API.
+A minimal Kanban board built with React 19 + Vite. Supports drag-and-drop across three columns with inline-editable cards. No external drag libraries — pure HTML5 Drag API.
 
 ---
 
@@ -149,12 +149,6 @@ npm run dev
 npm run dev -- --port 3000
 ```
 
-**Node version mismatch**
-```bash
-# Install nvm for Windows and switch to Node 18
-nvm install 18
-nvm use 18
-```
 
 ---
 

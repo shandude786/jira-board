@@ -1,0 +1,57 @@
+.col {
+  background: #efefea;
+  border-radius: 12px;
+  border: 0.5px solid rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition:
+    background 0.15s,
+    border-color 0.15s;
+}
+
+.col.over {
+  background: rgba(83, 74, 183, 0.05);
+  border-color: rgba(83, 74, 183, 0.28);
+}
+
+.header {
+  padding: 14px 18px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 0.5px solid rgba(0, 0, 0, 0.08);
+}
+
+.title {
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #888;
+}
+
+.count {
+  font-size: 12px;
+  font-weight: 500;
+  background: #fff;
+  color: #999;
+  border: 0.5px solid rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+  padding: 1px 9px;
+  min-width: 24px;
+  text-align: center;
+}
+
+.body {
+  padding: 12px;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dropLine {
+  height: 2px;
+  border-radius: 2px;
+  background: rgba(83, 74, 183, 0.5);
+  margin: 2px 0;
+}
